@@ -1,0 +1,8 @@
+Flask-Migrate migration directory.
+
+Commands:
+  flask --app run.py db init
+  flask --app run.py db migrate -m "initial schema"
+  flask --app run.py db upgrade
+
+This project also includes database.sql as a MySQL bootstrap script matching the SRS schema.

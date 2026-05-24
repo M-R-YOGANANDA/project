@@ -358,7 +358,10 @@ CREATE TABLE attendance_windows (
     CONSTRAINT fk_attendance_opened_by
         FOREIGN KEY (opened_by)
         REFERENCES users(id)
-        ON DELETE CASCADE
+        ON DELETE CASCADE,
+
+    CONSTRAINT uq_attendance_window
+        UNIQUE(course_id, semester_id, batch_id, window_date)
 );
 
 -- =========================================================
